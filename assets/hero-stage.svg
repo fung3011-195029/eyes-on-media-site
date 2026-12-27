@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05191a"/><stop offset=".55" stop-color="#0d585a"/><stop offset="1" stop-color="#040b0b"/></linearGradient><radialGradient id="glow" cx=".5" cy=".35" r=".55"><stop offset="0" stop-color="#2af8ff" stop-opacity="0.55"/><stop offset="1" stop-color="#2af8ff" stop-opacity="0"/></radialGradient><linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45f5ff"/><stop offset="1" stop-color="#05191a"/></linearGradient><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs><rect width="1600" height="1000" fill="url(#bg)"/>
+   <rect width="1600" height="1000" fill="url(#glow)"/>
+   <polygon points="700,0 900,0 1020,1000 120,1000" fill="#3bf7ff" opacity="0.18"/>
+   <polygon points="760,0 840,0 820,1000 520,1000" fill="#6af6ff" opacity="0.22"/>
+   <polygon points="820,0 880,0 1200,1000 980,1000" fill="#b8f9ff" opacity="0.16"/>
+   <polygon points="200,0 240,0 280,1000 -100,1000" fill="#2dfaff" opacity="0.14"/>
+   <polygon points="1400,0 1440,0 1720,1000 1300,1000" fill="#2dfaff" opacity="0.14"/>
+   <ellipse cx="800" cy="1010" rx="760" ry="180" fill="url(#floor)"/>
+   <g fill="#06090a" opacity=".96">
+     <path d="M0 1000 L0 860 Q40 830 70 860 Q90 800 120 845 Q150 815 180 850 Q210 790 240 840 Q270 820 300 855 Q330 800 360 845 Q390 815 420 850 Q450 790 480 840 Q520 805 550 850 Q580 820 610 855 Q640 795 670 845 Q700 820 730 850 Q760 800 790 845 Q820 815 850 850 Q880 790 910 840 Q940 810 970 850 Q1000 800 1030 845 Q1060 820 1090 850 Q1120 790 1150 840 Q1180 810 1210 850 Q1240 800 1270 845 Q1300 820 1330 850 Q1360 790 1390 840 Q1420 815 1450 850 Q1480 800 1510 845 Q1540 820 1600 850 L1600 1000Z"/>
+     <rect x="250" y="760" width="14" height="90" rx="7" transform="rotate(-18 257 805)"/>
+     <rect x="1180" y="750" width="14" height="95" rx="7" transform="rotate(14 1187 797)"/>
+     <rect x="720" y="770" width="12" height="80" rx="6"/>
+   </g>
+   <circle cx="180" cy="180" r="90" fill="#5af8ff" opacity="0.18"/><circle cx="1400" cy="260" r="120" fill="#59f5ff" opacity="0.16"/><circle cx="1200" cy="120" r="40" fill="#c2faff" opacity="0.25"/><circle cx="380" cy="300" r="26" fill="#c2faff" opacity="0.3"/><circle cx="980" cy="220" r="18" fill="#fff" opacity="0.5"/><circle cx="620" cy="140" r="12" fill="#fff" opacity="0.45"/><circle cx="300" cy="90" r="8" fill="#fff" opacity="0.4"/>
+   <path d="M520 218 Q520 240 542 240 Q520 240 520 262 Q520 240 498 240 Q520 240 520 218Z" fill="#c7fbff" opacity="0.8"/><path d="M1100 314 Q1100 330 1116 330 Q1100 330 1100 346 Q1100 330 1084 330 Q1100 330 1100 314Z" fill="#fff" opacity="0.7"/><path d="M130 408 Q130 420 142 420 Q130 420 130 432 Q130 420 118 420 Q130 420 130 408Z" fill="#9ef9ff" opacity="0.7"/>
+   <rect width="1600" height="1000" filter="url(#g)" opacity="0.16" style="mix-blend-mode:overlay"/></svg>
