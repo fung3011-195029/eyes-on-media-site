@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d222c"/><stop offset=".55" stop-color="#21526a"/><stop offset="1" stop-color="#0b1419"/></linearGradient><radialGradient id="glow" cx=".5" cy=".45" r=".5"><stop offset="0" stop-color="#48eceb" stop-opacity="0.5"/><stop offset="1" stop-color="#48eceb" stop-opacity="0"/></radialGradient><linearGradient id="ls2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7f3f3"/><stop offset=".5" stop-color="#72f4f3"/><stop offset="1" stop-color="#5dbeef"/></linearGradient><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs><rect width="1200" height="900" fill="url(#bg)"/><rect width="1200" height="900" fill="url(#glow)"/>
+   <g transform="rotate(18 600 450)">
+     <rect x="520" y="140" width="160" height="440" rx="80" fill="url(#ls2)"/>
+     <rect x="545" y="170" width="40" height="360" rx="20" fill="#fff" opacity=".45"/>
+     <rect x="565" y="580" width="70" height="260" rx="22" fill="#151e23"/>
+     <circle cx="600" cy="640" r="14" fill="#a8f9f8"/>
+   </g>
+   <path d="M260 210 Q260 240 290 240 Q260 240 260 270 Q260 240 230 240 Q260 240 260 210Z" fill="#fff" opacity="0.85"/><path d="M960 616 Q960 640 984 640 Q960 640 960 664 Q960 640 936 640 Q960 640 960 616Z" fill="#8aeffd" opacity="0.9"/><path d="M880 164 Q880 180 896 180 Q880 180 880 196 Q880 180 864 180 Q880 180 880 164Z" fill="#fff" opacity="0.7"/>
+   <circle cx="200" cy="700" r="70" fill="#72f4f3" opacity="0.3"/><circle cx="1000" cy="300" r="90" fill="#8ad2f6" opacity="0.3"/>
+   <rect width="1200" height="900" filter="url(#g)" opacity="0.14" style="mix-blend-mode:overlay"/></svg>
