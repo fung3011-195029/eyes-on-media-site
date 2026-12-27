@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#153a4d"/><stop offset=".55" stop-color="#319bd0"/><stop offset="1" stop-color="#0d2531"/></linearGradient><radialGradient id="heart" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#a8f9f8"/><stop offset="1" stop-color="#48eceb"/></radialGradient><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs><rect width="1200" height="900" fill="url(#bg)"/>
+   <g transform="rotate(-4 600 450)"><rect x="140" y="260" width="920" height="380" rx="18" fill="#f7ffff" stroke="#48eceb" stroke-width="10"/>
+   <rect x="180" y="300" width="840" height="300" rx="10" fill="none" stroke="#8ad2f6" stroke-width="4" stroke-dasharray="14 12"/>
+   <circle cx="600" cy="450" r="90" fill="url(#heart)"/>
+   <path d="M600 500 C520 440 540 370 600 410 C660 370 680 440 600 500Z" fill="#fff"/>
+   <rect x="300" y="420" width="160" height="26" rx="13" fill="#a8f9f8"/><rect x="740" y="420" width="160" height="26" rx="13" fill="#b5dffd"/>
+   <circle cx="180" cy="300" r="16" fill="#5dbeef"/><circle cx="1020" cy="300" r="16" fill="#5dbeef"/></g>
+   <path d="M220 154 Q220 180 246 180 Q220 180 220 206 Q220 180 194 180 Q220 180 220 154Z" fill="#fff" opacity="0.85"/><path d="M1000 738 Q1000 760 1022 760 Q1000 760 1000 782 Q1000 760 978 760 Q1000 760 1000 738Z" fill="#8aeffd" opacity="0.9"/>
+   <rect width="1200" height="900" filter="url(#g)" opacity="0.14" style="mix-blend-mode:overlay"/></svg>
