@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eyes On Media｜香港娛樂・應援・生活</title>
+<meta name="description" content="Eyes On Media：香港娛樂新聞、明星偶像、應援、演唱會活動與生活熱話。">
+<meta name="theme-color" content="#57bfd0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳至內容</a>
+
+<div class="draft-bar">本機設計草稿 · 文章及圖片均為<span>示範內容</span></div>
+
+<!-- Top utility bar -->
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span class="topbar-date" id="today-date">2026年12月24日（星期四）</span>
+    <span class="topbar-tag">香港娛樂 · 應援 · 生活</span>
+    <div class="topbar-social">
+      <a href="#follow" aria-label="Instagram（連結待補）" title="Instagram（連結待補）"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#follow" aria-label="Facebook（連結待補）" title="Facebook（連結待補）"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.4.2-.5.5-.5z"/></svg></a>
+      <a href="#follow" aria-label="Threads（連結待補）" title="Threads（連結待補）"><svg viewBox="0 0 24 24"><path d="M16.5 11.2c-.2-2.6-1.8-4.2-4.4-4.2-2 0-3.5.9-4.2 2.4l1.7.9c.4-.9 1.2-1.4 2.4-1.4 1.4 0 2.2.8 2.4 2.1-.7-.2-1.5-.3-2.3-.3-2.5 0-4.1 1.3-4.1 3.2 0 1.8 1.5 3 3.5 3 2.3 0 3.8-1.4 4.3-3.4.6.5.9 1.2.9 2 0 1.8-1.6 3.3-4.4 3.3-3.3 0-5.3-2.2-5.3-5.8s2-5.8 5.3-5.8c1.9 0 3.3.7 4.2 2.1l1.6-1.1C16.8 6.1 14.8 5.2 12.3 5.2 7.7 5.2 5 8.3 5 12s2.7 6.8 7.3 6.8c3.8 0 6.3-2.2 6.3-5.2 0-1.4-.7-2.6-2.1-3.4zM11.6 15c-.9 0-1.5-.4-1.5-1.1 0-.8.8-1.3 2-1.3.6 0 1.2.1 1.7.2-.3 1.4-1.1 2.2-2.2 2.2z"/></svg></a>
+      <a href="https://t.me/EyesOnMediaBot" target="_blank" rel="noopener" aria-label="Telegram 機械人" title="Telegram 機械人"><svg viewBox="0 0 24 24"><path d="M21 4 3.5 10.8c-.9.3-.9 1.5.1 1.8l4.4 1.4 1.7 5.2c.3.8 1.3.9 1.8.3l2.3-2.5 4.3 3.2c.6.5 1.5.1 1.7-.6L22 5.1c.2-.8-.3-1.3-1-1.1zM9.3 13.4l8.2-5.1c.2-.1.4.1.2.3l-6.6 6.1-.3 2.9-1.5-4.2z"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<!-- Masthead -->
+<header class="masthead">
+  <div class="wrap masthead-in">
+    <button class="icon-btn menu-btn" id="menu-btn" aria-label="開啟選單" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="index.html" aria-label="Eyes On Media 首頁">
+      <img src="assets/logo-mark.svg" alt="" width="52" height="52" class="brand-mark">
+      <span class="brand-text">
+        <span class="brand-name">EYES ON MEDIA</span>
+        <span class="brand-sub">睇盡香港娛樂 · 應援 · 生活</span>
+      </span>
+    </a>
+    <div class="masthead-actions">
+      <button class="icon-btn" id="search-btn" aria-label="搜尋" aria-expanded="false" aria-controls="search-panel">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <a class="btn btn-dark masthead-cta" href="https://fung3011-195029.github.io/hk-support-alliance-site/" target="_blank" rel="noopener">香港應援聯盟</a>
+    </div>
+  </div>
+  <div class="search-panel" id="search-panel" hidden>
+    <form class="wrap search-form" role="search" onsubmit="return false">
+      <input type="search" id="search-input" placeholder="搜尋示範文章標題…" aria-label="搜尋示範文章">
+      <button type="button" class="btn btn-brand" id="search-close">關閉</button>
+    </form>
+    <div class="wrap search-results" id="search-results" aria-live="polite"></div>
+  </div>
+</header>
+
+<!-- Category nav -->
+<nav class="main-nav" id="main-nav" aria-label="主要分類">
+  <div class="wrap">
+    <ul class="nav-list">
+      <li><a href="#main" class="is-active">首頁</a></li>
+      <li><a href="#latest">娛樂新聞</a></li>
+      <li><a href="#idols">明星偶像</a></li>
+      <li><a href="#support">應援</a></li>
+      <li><a href="#events">演唱會／活動</a></li>
+      <li><a href="#screen">影視劇集</a></li>
+      <li><a href="#life">生活熱話</a></li>
+      <li><a href="#trending">熱門話題</a></li>
+      <li class="nav-ext"><a href="https://fung3011-195029.github.io/hk-support-alliance-site/" target="_blank" rel="noopener">應援投稿 ↗</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero wrap" aria-label="焦點報道">
+    <div class="carousel" id="carousel" aria-roledescription="carousel">
+      <div class="slides">
+        <article class="slide is-active" data-slide="0">
+          <img src="assets/hero-stage.svg" alt="" class="slide-img">
+          <div class="slide-body">
+            <div class="meta-row"><span class="chip chip-brand">娛樂新聞</span><span class="demo">示範內容</span></div>
+            <h2 class="slide-title"><a href="#">聖誕檔期演唱會輪住開：今年尾全港舞台焦點一次睇（示範標題）</a></h2>
+            <p class="slide-dek">由場館交通、應援安排到散場人流，整理一份歌迷出發前要知的清單。</p>
+            <div class="slide-foot"><span>Eyes On Media 編輯部</span><span>·</span><time>2026.12.24</time></div>
+          </div>
+        </article>
+        <article class="slide" data-slide="1">
+          <img src="assets/hero-support.svg" alt="" class="slide-img">
+          <div class="slide-body">
+            <div class="meta-row"><span class="chip chip-support">應援</span><span class="demo demo-light">示範內容</span></div>
+            <h2 class="slide-title"><a href="#">生日應援點樣先唔撞期？燈牌、廣告、應援物懶人包（示範標題）</a></h2>
+            <p class="slide-dek">由構思、集資到現場安排，整理粉絲站常見流程，並連去香港應援聯盟睇最新應援。</p>
+            <div class="slide-foot"><span>Eyes On Media 編輯部</span><span>·</span><time>2026.12.23</time></div>
+          </div>
+        </article>
+        <article class="slide" data-slide="2">
+          <img src="assets/hero-life.svg" alt="" class="slide-img slide-img-light">
+          <div class="slide-body slide-body-light">
+            <div class="meta-row"><span class="chip chip-life">生活熱話</span><span class="demo demo-dark">示範內容</span></div>
+            <h2 class="slide-title"><a href="#">旅行群組名，越爛越好？網民分享最抵死團名（示範標題）</a></h2>
+            <p class="slide-dek">「身首爾處」、「納米髒東西」……一個群組名，反映港人旅行幽默感。</p>
+            <div class="slide-foot"><span>Eyes On Media 編輯部</span><span>·</span><time>2026.12.22</time></div>
+          </div>
+        </article>
+      </div>
+      <button class="car-btn car-prev" id="car-prev" aria-label="上一則焦點">‹</button>
+      <button class="car-btn car-next" id="car-next" aria-label="下一則焦點">›</button>
+      <div class="car-dots" id="car-dots" role="tablist" aria-label="選擇焦點報道">
+        <button role="tab" aria-selected="true" aria-label="第 1 則"></button>
+        <button role="tab" aria-selected="false" aria-label="第 2 則"></button>
+        <button role="tab" aria-selected="false" aria-label="第 3 則"></button>
+      </div>
+    </div>
+
+    <aside class="hero-side" aria-label="編輯精選">
+      <div class="side-head"><span class="eyebrow">EDITOR'S PICKS</span><h3>編輯精選</h3></div>
+      <ol class="pick-list">
+        <li><a href="#"><img src="assets/art-studio.svg" alt=""><span class="pick-txt"><span class="pick-cat">明星偶像</span><span class="pick-title">手機封存之後，先聽到錄音室（示範）</span><time>12.24</time></span></a></li>
+        <li><a href="#"><img src="assets/art-jelly.svg" alt=""><span class="pick-txt"><span class="pick-cat">生活熱話</span><span class="pick-title">獅子山變咗啫喱：香港啫喱物語（示範）</span><time>12.23</time></span></a></li>
+        <li><a href="#"><img src="assets/art-banner.svg" alt=""><span class="pick-txt"><span class="pick-cat">應援</span><span class="pick-title">應援廣告打卡位點揀？粉絲實測分享（示範）</span><time>12.22</time></span></a></li>
+        <li><a href="#"><img src="assets/art-award.svg" alt=""><span class="pick-txt"><span class="pick-cat">娛樂新聞</span><span class="pick-title">年尾頒獎禮季開始：入圍名單懶人包（示範）</span><time>12.21</time></span></a></li>
+      </ol>
+    </aside>
+  </section>
+
+  <!-- Ticker -->
+  <div class="ticker" aria-label="最新快訊">
+    <div class="wrap ticker-in">
+      <span class="ticker-label">快訊</span>
+      <div class="ticker-track"><div class="ticker-move">
+        <a href="#">示範：週末大型演出交通安排懶人包</a><a href="#">示範：人氣偶像生日應援一覽</a><a href="#">示範：聖誕好去處打卡推介</a><a href="#">示範：新劇開播時間表</a>
+        <a href="#" aria-hidden="true" tabindex="-1">示範：週末大型演出交通安排懶人包</a><a href="#" aria-hidden="true" tabindex="-1">示範：人氣偶像生日應援一覽</a><a href="#" aria-hidden="true" tabindex="-1">示範：聖誕好去處打卡推介</a><a href="#" aria-hidden="true" tabindex="-1">示範：新劇開播時間表</a>
+      </div></div>
+    </div>
+  </div>
+
+  <!-- LATEST -->
+  <section class="section wrap" id="latest">
+    <div class="sec-head">
+      <div><span class="eyebrow">LATEST</span><h2>最新文章 <small>娛樂新聞</small></h2></div>
+      <a class="more" href="#">更多文章 →</a>
+    </div>
+    <div class="latest-grid">
+      <article class="card card-lead">
+        <a href="#" class="card-media"><img src="assets/art-studio.svg" alt=""><span class="chip chip-brand">娛樂新聞</span></a>
+        <div class="card-body">
+          <h3><a href="#">手機封存之後，先聽到錄音室：歌手回歸前的準備（示範標題）</a></h3>
+          <p>由舞台走入錄音室，整理回歸消息、作品風格與歌迷期待。</p>
+          <div class="card-meta"><span class="demo">示範內容</span><time>2026.12.24</time></div>
+        </div>
+      </article>
+      <article class="card">
+        <a href="#" class="card-media"><img src="assets/art-award.svg" alt=""><span class="chip chip-brand">娛樂新聞</span></a>
+        <div class="card-body"><h3><a href="#">年尾頒獎禮季：焦點獎項同入圍名單一文睇（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.23</time></div></div>
+      </article>
+      <article class="card">
+        <a href="#" class="card-media"><img src="assets/art-music.svg" alt=""><span class="chip chip-brand">娛樂新聞</span></a>
+        <div class="card-body"><h3><a href="#">新歌速遞：本週最值得 loop 的廣東歌（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.23</time></div></div>
+      </article>
+      <article class="card">
+        <a href="#" class="card-media"><img src="assets/art-city.svg" alt=""><span class="chip chip-brand">娛樂新聞</span></a>
+        <div class="card-body"><h3><a href="#">維港夜景成演唱會背景？盤點城中舞台名場面（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.22</time></div></div>
+      </article>
+      <article class="card">
+        <a href="#" class="card-media"><img src="assets/art-podcast.svg" alt=""><span class="chip chip-brand">娛樂新聞</span></a>
+        <div class="card-body"><h3><a href="#">專訪精華：幕後團隊點樣準備一場大型演出（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.21</time></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 應援 -->
+  <section class="support" id="support">
+    <div class="wrap">
+      <div class="sec-head sec-head-light">
+        <div><span class="eyebrow eyebrow-light">FAN SUPPORT</span><h2>應援專區 <small>by 香港應援聯盟</small></h2></div>
+        <a class="more more-light" href="https://fung3011-195029.github.io/hk-support-alliance-site/" target="_blank" rel="noopener">前往香港應援聯盟 ↗</a>
+      </div>
+      <div class="support-grid">
+        <div class="support-cta">
+          <img src="assets/hero-support.svg" alt="" class="support-bg">
+          <div class="support-cta-body">
+            <span class="chip chip-support">應援網</span>
+            <h3>搵晒全港應援活動<br>一站投稿、一站睇晒</h3>
+            <p>香港應援聯盟集合生日應援、應援廣告、派發應援物等活動，方便粉絲查閱同投稿。</p>
+            <div class="support-btns">
+              <a class="btn btn-grad" href="https://fung3011-195029.github.io/hk-support-alliance-site/" target="_blank" rel="noopener">睇今日應援</a>
+              <a class="btn btn-ghost-light" href="https://t.me/EyesOnMediaBot" target="_blank" rel="noopener">Telegram 通知</a>
+            </div>
+          </div>
+        </div>
+        <div class="support-cards">
+          <article class="scard"><div class="scard-top"><span class="scard-date"><b>28</b>DEC</span><span class="status">示範</span></div><h4>偶像生日應援 · 燈牌及廣告（示範）</h4><p>地點：待定 · 類型：生日應援</p></article>
+          <article class="scard"><div class="scard-top"><span class="scard-date"><b>31</b>DEC</span><span class="status">示範</span></div><h4>除夕倒數活動應援物派發（示範）</h4><p>地點：待定 · 類型：應援物</p></article>
+          <article class="scard"><div class="scard-top"><span class="scard-date"><b>04</b>JAN</span><span class="status">示範</span></div><h4>演唱會場外應援攤位（示範）</h4><p>地點：待定 · 類型：場外應援</p></article>
+          <article class="scard scard-article"><img src="assets/art-lightstick.svg" alt=""><div><span class="pick-cat">應援評論</span><h4><a href="#">應援文化點樣由「小眾」變成城市風景？（示範標題）</a></h4></div></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IDOLS -->
+  <section class="section wrap" id="idols">
+    <div class="sec-head">
+      <div><span class="eyebrow">STARS &amp; IDOLS</span><h2>明星偶像</h2></div>
+      <a class="more" href="#">更多 →</a>
+    </div>
+    <div class="idol-grid">
+      <article class="card card-h"><a href="#" class="card-media"><img src="assets/art-idol.svg" alt=""></a><div class="card-body"><span class="pick-cat">明星偶像</span><h3><a href="#">舞台造型大檢閱：今年最搶鏡的演出造型（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.22</time></div></div></article>
+      <article class="card card-h"><a href="#" class="card-media"><img src="assets/art-podcast.svg" alt=""></a><div class="card-body"><span class="pick-cat">明星偶像</span><h3><a href="#">訪問金句合集：藝人最真誠的一次回應（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.21</time></div></div></article>
+      <article class="card card-h"><a href="#" class="card-media"><img src="assets/art-music.svg" alt=""></a><div class="card-body"><span class="pick-cat">明星偶像</span><h3><a href="#">新專輯開箱：曲目亮點同製作班底（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.20</time></div></div></article>
+      <article class="card card-h"><a href="#" class="card-media"><img src="assets/art-studio.svg" alt=""></a><div class="card-body"><span class="pick-cat">明星偶像</span><h3><a href="#">由新人到紅館：回顧成長路上的轉捩點（示範標題）</a></h3><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.19</time></div></div></article>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="section section-tint" id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="eyebrow">CONCERTS &amp; EVENTS</span><h2>演唱會／活動</h2></div>
+        <a class="more" href="#">完整活動表 →</a>
+      </div>
+      <div class="event-layout">
+        <div class="event-list">
+          <a class="event" href="#"><span class="ev-date"><b>26</b><i>12月 · 六</i></span><span class="ev-body"><span class="ev-venue">場館待定</span><span class="ev-title">聖誕週末音樂會（示範）</span></span><span class="ev-tag">演唱會</span></a>
+          <a class="event" href="#"><span class="ev-date"><b>31</b><i>12月 · 四</i></span><span class="ev-body"><span class="ev-venue">場館待定</span><span class="ev-title">除夕倒數演出（示範）</span></span><span class="ev-tag">活動</span></a>
+          <a class="event" href="#"><span class="ev-date"><b>03</b><i>1月 · 日</i></span><span class="ev-body"><span class="ev-venue">場館待定</span><span class="ev-title">人氣組合亞洲巡演香港站（示範）</span></span><span class="ev-tag">演唱會</span></a>
+          <a class="event" href="#"><span class="ev-date"><b>10</b><i>1月 · 日</i></span><span class="ev-body"><span class="ev-venue">場館待定</span><span class="ev-title">頒獎典禮及紅地氈直播（示範）</span></span><span class="ev-tag">頒獎禮</span></a>
+          <a class="event" href="#"><span class="ev-date"><b>17</b><i>1月 · 日</i></span><span class="ev-body"><span class="ev-venue">場館待定</span><span class="ev-title">粉絲見面會（示範）</span></span><span class="ev-tag">見面會</span></a>
+        </div>
+        <article class="event-feature">
+          <img src="assets/art-arena.svg" alt="">
+          <div class="event-feature-body">
+            <div class="meta-row"><span class="chip chip-brand">演唱會攻略</span><span class="demo demo-light">示範內容</span></div>
+            <h3><a href="#">入場前必讀：演唱會行李、應援物及交通貼士（示範標題）</a></h3>
+            <p>整理入場注意事項，幫你安心入場、盡情應援。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN + LIFE -->
+  <section class="section wrap two-col">
+    <div id="screen">
+      <div class="sec-head"><div><span class="eyebrow">FILM &amp; DRAMA</span><h2>影視劇集</h2></div><a class="more" href="#">更多 →</a></div>
+      <article class="card card-wide">
+        <a href="#" class="card-media"><img src="assets/art-film.svg" alt=""><span class="chip chip-brand">影視劇集</span></a>
+        <div class="card-body"><h3><a href="#">賀歲片檔期前瞻：今年有咩值得入場？（示範標題）</a></h3><p>整理上映日期、卡士同睇點。</p><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.22</time></div></div>
+      </article>
+      <ul class="mini-list">
+        <li><a href="#"><img src="assets/art-tv.svg" alt=""><span><span class="mini-title">綜藝節目回歸：新一季睇點整理（示範）</span><time>2026.12.20</time></span></a></li>
+        <li><a href="#"><img src="assets/art-film.svg" alt=""><span><span class="mini-title">串流平台本月新上架片單（示範）</span><time>2026.12.19</time></span></a></li>
+        <li><a href="#"><img src="assets/art-podcast.svg" alt=""><span><span class="mini-title">幕後花絮：導演拆解一場關鍵戲（示範）</span><time>2026.12.18</time></span></a></li>
+      </ul>
+    </div>
+    <div id="life">
+      <div class="sec-head"><div><span class="eyebrow">LIFESTYLE</span><h2>生活熱話</h2></div><a class="more" href="#">更多 →</a></div>
+      <article class="card card-wide">
+        <a href="#" class="card-media"><img src="assets/art-jelly.svg" alt=""><span class="chip chip-life">生活熱話</span></a>
+        <div class="card-body"><h3><a href="#">獅子山變咗啫喱：香港啫喱物語展覽（示範標題）</a></h3><p>將熟悉的城市輪廓變成甜品藝術，打卡之餘認識本地故事。</p><div class="card-meta"><span class="demo">示範內容</span><time>2026.12.23</time></div></div>
+      </article>
+      <ul class="mini-list">
+        <li><a href="#"><img src="assets/art-travel.svg" alt=""><span><span class="mini-title">旅行群組名，越爛越好？（示範）</span><time>2026.12.22</time></span></a></li>
+        <li><a href="#"><img src="assets/art-cafe.svg" alt=""><span><span class="mini-title">冬日暖身：城中節日限定飲品（示範）</span><time>2026.12.20</time></span></a></li>
+        <li><a href="#"><img src="assets/art-city.svg" alt=""><span><span class="mini-title">聖誕燈飾夜遊路線推介（示範）</span><time>2026.12.18</time></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TRENDING -->
+  <section class="section wrap trending" id="trending">
+    <div class="sec-head"><div><span class="eyebrow">TRENDING</span><h2>熱門話題</h2></div><span class="demo">示範排名</span></div>
+    <ol class="rank-list">
+      <li><a href="#"><span class="rank">1</span><span class="rank-body"><span class="pick-cat">娛樂新聞</span><span class="rank-title">聖誕檔期演唱會輪住開：今年尾全港舞台焦點一次睇（示範）</span></span></a></li>
+      <li><a href="#"><span class="rank">2</span><span class="rank-body"><span class="pick-cat">應援</span><span class="rank-title">生日應援點樣先唔撞期？燈牌、廣告、應援物懶人包（示範）</span></span></a></li>
+      <li><a href="#"><span class="rank">3</span><span class="rank-body"><span class="pick-cat">生活熱話</span><span class="rank-title">旅行群組名，越爛越好？（示範）</span></span></a></li>
+      <li><a href="#"><span class="rank">4</span><span class="rank-body"><span class="pick-cat">生活熱話</span><span class="rank-title">獅子山變咗啫喱：香港啫喱物語展覽（示範）</span></span></a></li>
+      <li><a href="#"><span class="rank">5</span><span class="rank-body"><span class="pick-cat">明星偶像</span><span class="rank-title">手機封存之後，先聽到錄音室（示範）</span></span></a></li>
+      <li><a href="#"><span class="rank">6</span><span class="rank-body"><span class="pick-cat">影視劇集</span><span class="rank-title">賀歲片檔期前瞻：今年有咩值得入場？（示範）</span></span></a></li>
+    </ol>
+  </section>
+
+  <!-- FOLLOW -->
+  <section class="follow" id="follow">
+    <div class="wrap follow-in">
+      <div>
+        <span class="eyebrow">FOLLOW US</span>
+        <h2>Follow Eyes On Media</h2>
+        <p>每日香港娛樂、應援同生活熱話，IG・FB・Threads 同步更新。</p>
+      </div>
+      <div class="follow-links">
+        <a class="social-pill" href="#" data-placeholder="social"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg><span>Instagram<small>連結待補</small></span></a>
+        <a class="social-pill" href="#" data-placeholder="social"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.4.2-.5.5-.5z"/></svg><span>Facebook<small>連結待補</small></span></a>
+        <a class="social-pill" href="#" data-placeholder="social"><svg viewBox="0 0 24 24"><path d="M16.5 11.2c-.2-2.6-1.8-4.2-4.4-4.2-2 0-3.5.9-4.2 2.4l1.7.9c.4-.9 1.2-1.4 2.4-1.4 1.4 0 2.2.8 2.4 2.1-.7-.2-1.5-.3-2.3-.3-2.5 0-4.1 1.3-4.1 3.2 0 1.8 1.5 3 3.5 3 2.3 0 3.8-1.4 4.3-3.4.6.5.9 1.2.9 2 0 1.8-1.6 3.3-4.4 3.3-3.3 0-5.3-2.2-5.3-5.8s2-5.8 5.3-5.8c1.9 0 3.3.7 4.2 2.1l1.6-1.1C16.8 6.1 14.8 5.2 12.3 5.2 7.7 5.2 5 8.3 5 12s2.7 6.8 7.3 6.8c3.8 0 6.3-2.2 6.3-5.2 0-1.4-.7-2.6-2.1-3.4zM11.6 15c-.9 0-1.5-.4-1.5-1.1 0-.8.8-1.3 2-1.3.6 0 1.2.1 1.7.2-.3 1.4-1.1 2.2-2.2 2.2z"/></svg><span>Threads<small>連結待補</small></span></a>
+        <a class="social-pill" href="https://t.me/EyesOnMediaBot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 4 3.5 10.8c-.9.3-.9 1.5.1 1.8l4.4 1.4 1.7 5.2c.3.8 1.3.9 1.8.3l2.3-2.5 4.3 3.2c.6.5 1.5.1 1.7-.6L22 5.1c.2-.8-.3-1.3-1-1.1zM9.3 13.4l8.2-5.1c.2-.1.4.1.2.3l-6.6 6.1-.3 2.9-1.5-4.2z"/></svg><span>Telegram<small>@EyesOnMediaBot</small></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="index.html"><img src="assets/logo-mark.svg" alt="" width="44" height="44" class="brand-mark"><span class="brand-text"><span class="brand-name">EYES ON MEDIA</span><span class="brand-sub">睇盡香港娛樂 · 應援 · 生活</span></span></a>
+      <p>香港娛樂及應援評論內容品牌，同時營運香港應援聯盟。</p>
+    </div>
+    <div>
+      <h4>分類</h4>
+      <ul><li><a href="#latest">娛樂新聞</a></li><li><a href="#idols">明星偶像</a></li><li><a href="#support">應援</a></li><li><a href="#events">演唱會／活動</a></li><li><a href="#screen">影視劇集</a></li><li><a href="#life">生活熱話</a></li></ul>
+    </div>
+    <div>
+      <h4>相關連結</h4>
+      <ul><li><a href="https://fung3011-195029.github.io/hk-support-alliance-site/" target="_blank" rel="noopener">香港應援聯盟 ↗</a></li><li><a href="https://t.me/EyesOnMediaBot" target="_blank" rel="noopener">Telegram 機械人</a></li><li><a href="#follow">社交平台</a></li></ul>
+    </div>
+    <div>
+      <h4>合作查詢</h4>
+      <ul><li>廣告或合作：<span class="todo">待補</span></li><li>投稿或採訪：<span class="todo">待補</span></li></ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 Eyes On Media. 本頁為設計草稿，內容均為示範。</span>
+    <a href="#main" class="to-top">返回頂部 ↑</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
